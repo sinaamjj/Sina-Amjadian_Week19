@@ -26,16 +26,6 @@ function Dashboard() {
   const [page, setPage] = useState(1);
   const [query, setQuery] = useState("");
 
-  // useEffect(() => {
-  //   dispatch(fetchProducts({ page, limit: 10 }));
-  // }, [dispatch, page]);
-
-  // useEffect(() => {
-  //   const t = setTimeout(() => {
-  //     dispatch(fetchProducts({ page, limit: 10, name: query || undefined }));
-  //   }, 400);
-  //   return () => clearTimeout(t);
-  // }, [dispatch, page, query]);
   useEffect(() => {
     const t = setTimeout(() => {
       const q = query.trim();
