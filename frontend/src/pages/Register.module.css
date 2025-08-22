@@ -1,0 +1,79 @@
+.container {
+  max-width: 420px;
+  margin: 3% auto;
+  padding: 20px;
+  border: 1px solid #e4e4e4;
+  border-radius: 30px;
+  background-color: #fff;
+  direction: rtl;
+  font-family: "vazir";
+}
+.logo {
+  text-align: center;
+}
+
+.form {
+  display: grid;
+  gap: 14px;
+}
+.field {
+  display: grid;
+  gap: 6px;
+}
+
+.label {
+  font-size: 14px;
+  color: #8294b3;
+}
+
+.input {
+  font-family: "vazir";
+  padding: 15px 12px;
+  font-size: 1rem;
+  border-radius: 8px;
+  background: #f2f2f2;
+  color: rgba(40, 40, 40, 0.5);
+  border: none;
+  outline: none;
+  font-weight: bold;
+}
+
+.error {
+  color: #ff6b6b;
+  font-size: 12px;
+}
+
+.btn {
+  font-family: "vazir";
+  margin-top: 20px;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+.btnPrimary {
+  font-size: 1.1rem;
+  padding: 15px;
+  background: #55a3f0;
+  color: #fff;
+}
+.btnPrimary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.link {
+  color: #3a8bed;
+  text-decoration: none;
+  margin-right: 10px;
+}
+
+.account {
+  margin-top: 12px;
+}
+
+.formlog {
+  text-align: center;
+  font-family: "vazir";
+  margin-bottom: 15%;
+}

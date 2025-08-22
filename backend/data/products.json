@@ -1,0 +1,32 @@
+[
+  {
+    "id": "81f1b74b-578c-4471-8bc7-8773935790da",
+    "name": "ا",
+    "price": "2000",
+    "inventory": "56"
+  },
+  {
+    "id": "0f2c7b95-d0d1-40f2-8d79-4c352b3ef214",
+    "name": "gffd",
+    "price": "312312",
+    "inventory": "654564"
+  },
+  {
+    "id": "5f804c5c-5437-46d1-9031-0aa19dd25799",
+    "name": "pppp",
+    "price": 200,
+    "quantity": 2222
+  },
+  {
+    "id": "f8dfa777-6e4a-4f6e-b791-0b8a1b12f095",
+    "name": "salam",
+    "price": 100,
+    "quantity": 10000
+  },
+  {
+    "id": "205b7398-9e0d-4962-b476-1f265ef34e69",
+    "name": "meow",
+    "price": 20,
+    "quantity": 80
+  }
+]

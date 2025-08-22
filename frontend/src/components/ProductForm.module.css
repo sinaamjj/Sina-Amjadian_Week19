@@ -1,0 +1,55 @@
+.form {
+  display: grid;
+  gap: 12px;
+  width: 90%;
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+  margin-bottom: 15px;
+}
+
+.label {
+  font-size: 14px;
+  color: #8294b3;
+}
+
+.input {
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #f2f2f2;
+  color: #282828;
+  outline: none;
+  border: none;
+}
+
+.error {
+  color: #ff6b6b;
+  font-size: 12px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btn {
+  padding: 10px 90px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-family: "vazir";
+}
+.btnPrimary {
+  background: #3e7bfa;
+  color: #fff;
+}
+.btnPrimary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.btnGhost {
+  background-color: #dfdfdf;
+  color: #282828cc;
+}
